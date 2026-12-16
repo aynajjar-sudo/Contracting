@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nirvana Over The World - Contracting & Sourcing Portal</title>
+    <meta name="description" content="Nirvana Over The World - Comprehensive Contracting, Sourcing Data Entry, Quality Control & Stop-Sell Mission Management." />
+    <meta property="og:title" content="Nirvana Over The World - Contracting & Sourcing Portal" />
+    <meta property="og:description" content="Nirvana Over The World - Comprehensive Contracting, Sourcing Data Entry, Quality Control & Stop-Sell Mission Management." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('nirvana_crm_theme');
+          var mode = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', mode === 'dark');
+          root.dataset.theme = mode;
+          root.style.colorScheme = mode;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

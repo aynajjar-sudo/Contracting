@@ -1,0 +1,30 @@
+{
+  "id": "att-1795001680215-o68zm0",
+  "fileName": "sample_contract.pdf",
+  "fileFormat": "pdf",
+  "fileExtension": ".pdf",
+  "mimeType": "application/pdf",
+  "fileSizeBytes": 77,
+  "uploadedAt": "2026-11-18T11:34:40.215Z",
+  "uploadedBy": "Khaled Farouk",
+  "manifest": {
+    "exportedAt": "2026-11-18T11:34:40.215Z",
+    "ticket": {
+      "title": "Contract",
+      "hotelName": "Atlantis The Royal",
+      "destinationCountry": "United Arab Emirates",
+      "destinationCity": "Dubai",
+      "contractType": "new_contract",
+      "currency": "AED",
+      "validFrom": "2026-11-01",
+      "validTo": "2027-04-30",
+      "contractingOwner": "Khaled Farouk",
+      "notes": ""
+    },
+    "attachedDocument": {
+      "fileName": "sample_contract.pdf",
+      "fileFormat": "pdf",
+      "fileSizeBytes": 77
+    }
+  }
+}

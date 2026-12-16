@@ -1,0 +1,8 @@
+{
+  "name": "Nirvana Over The World - Contracting & Sourcing Portal",
+  "description": "Nirvana Over The World (NOW) Contracting, Sourcing Data Entry Loading, Quality Control Audit & Stop-Sell Mission Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

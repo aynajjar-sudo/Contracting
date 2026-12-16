@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --color-nirvana-gold: #c59b27;
+  --color-nirvana-gold-dark: #a9801a;
+  --color-nirvana-gold-light: #dfb746;
+  --color-nirvana-gold-ink: #8c6910;
+  --color-nirvana-obsidian: #0b0f17;
+  --color-nirvana-black: #000000;
+  --color-nirvana-charcoal: #121214;
+  --theme-canvas: #f8fafc;
+  --theme-surface: #ffffff;
+  --theme-border: #e2e8f0;
+  --theme-text: #0f172a;
+  color-scheme: light;
+}
+
+:root.dark {
+  --color-nirvana-gold-ink: #dfb746;
+  --theme-canvas: #060608;
+  --theme-surface: #0d0d10;
+  --theme-border: #262626;
+  --theme-text: #f5f5f5;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--theme-canvas);
+  color: var(--theme-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.text-nirvana-gold {
+  color: #c59b27;
+}
+
+.text-nirvana-gold-light {
+  color: #dfb746;
+}
+
+.bg-nirvana-gold {
+  background-color: #c59b27;
+}
+
+.bg-nirvana-gold-gradient {
+  background: linear-gradient(135deg, #a9801a 0%, #c59b27 50%, #dfb746 100%);
+}
+
+.bg-nirvana-black-gradient {
+  background: linear-gradient(135deg, #000000 0%, #121214 50%, #1c1913 100%);
+}
+
+.border-nirvana-gold {
+  border-color: #c59b27;
+}
+
+.border-nirvana-gold-muted {
+  border-color: rgba(197, 155, 39, 0.3);
+}
+
+.gold-shadow {
+  box-shadow: 0 4px 20px -2px rgba(197, 155, 39, 0.15);
+}
+
